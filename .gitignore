@@ -4,6 +4,7 @@
 *.cat
 *.dat
 *.csv
+*_query_results/*
 
 ### Linux ###
 *~
